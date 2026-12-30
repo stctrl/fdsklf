@@ -1,0 +1,11 @@
+{
+  "card": "玄阴界归家",
+  "version": "0.64.8",
+  "releasedAt": "2026-12-30",
+  "title": "v0.64.8 终版：玉女宗合宗、统一灵石、风华录立绘与云端自动查更",
+  "notes": "1. 玉女宗合宗重做与全员破身堕落\n2. 取消灵石分级，全界统一为单一灵石\n3. 风华录接入外链立绘，未遇不点亮\n4. 内置 GitHub 云端自动检查更新",
+  "minBaseVersion": "0.64.7",
+  "patchUrl": "",
+  "cardUrl": "update/玄阴界归家_v0.64.8_云端自动查更版.json",
+  "forceFullCard": false
+}
